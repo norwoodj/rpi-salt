@@ -3,7 +3,6 @@ base:
     - swapfile
     - network
     - ports
-    - veintitres
     - oh-my-zsh
     - go
     - node

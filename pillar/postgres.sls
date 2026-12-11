@@ -1,6 +1,6 @@
 postgres:
-  major_version: 16
-  apt_version: 16+257build1.1
+  major_version: 18
+  apt_version: 18+290ubuntu1
 
   databases:
     grafana:

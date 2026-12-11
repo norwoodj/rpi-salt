@@ -19,6 +19,7 @@ postgresql:
     - context:
         bind_port: {{ pillar.port_by_service.tcp.postgres }}
         unix_socket_directory: {{ pillar.postgres.unix_socket_directory }}
+        major_version: {{ pillar.postgres.major_version }}
 
 /etc/postgresql/{{ pillar.postgres.major_version }}/main/pg_hba.conf:
   file.managed:

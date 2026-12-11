@@ -2,7 +2,7 @@ tunnels:
   version: 2025.1.1
 
   instances:
-    4ee6f69e-b202-4be9-825d-803b306c4e9a:
+    0a86f977-e739-4630-9ac0-cbb3dc9aa940:
       private_network: true
       hostnames:
         bolas: unix:/run/bolas/bolas.sock

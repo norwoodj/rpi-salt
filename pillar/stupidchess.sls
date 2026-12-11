@@ -1,6 +1,6 @@
 stupidchess:
   nginx_version: 2024.8.0
-  uwsgi_version: 2025.2.1
+  uwsgi_version: 2026.12.0
 
 users:
   stupidchess:
